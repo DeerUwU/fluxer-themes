@@ -87,7 +87,7 @@ body {
     /* Background
     /* ----------------------------------------------------------------------- */
     
-    /* Background Image | fluxer currently only allows using images hosted on their own servers. */
+    /* Background Image */
     --ThemeBackgroundImage: url("https://raw.githubusercontent.com/DeerUwU/fluxer-themes/refs/heads/main/assets/bg-3.gif");
     /* fallback color behind the background image. can be used to give your bg image a tint */
     --ThemeBackgroundColor: #222;

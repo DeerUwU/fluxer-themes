@@ -178,7 +178,6 @@ body::before {
 	background: transparent!important;
 }
 
-
 /* ---------------------------------------------------------------- */
 /* adding some color/blur to panels to look a little nicer
 /* ---------------------------------------------------------------- */
@@ -222,9 +221,9 @@ body::before {
 [data-flx="app.settings-modal-layout.settings-modal-desktop-sidebar.desktop-sidebar"], /* settings page sidebar */
 [data-flx="forum.forum-toolbar.entry-card"],
 [data-flx="forum.forum-post-card.card"]:hover,
+[data-flx="forum.forum-post-card.tag"],
 [data-flx="forum.forum-tag-pill.tag.click.button"],
 [data-flx="forum.forum-tag-pill.tag"],
-[data-flx="forum.forum-post-card.tag"],
 [data-flx="discovery.discovery.discovery-navbar.div"], /* discovery page navbar */
 [data-flx="discovery.discovery.discovery-guild-card.card.context-menu"], /* discovery page card */
 [data-flx="channel.lexical-channel-textarea-content.textarea-outer"]::after, /* chat input */
@@ -250,4 +249,8 @@ body::before {
 [data-flx="channel.channel-search-results.render-content.message-item"]
 {
     background: var(--theme-shade-light)!important;
+}
+
+[data-flx="forum.forum-tag-pill.tag.click.button"][aria-pressed="true"] {
+	background: var(--brand-primary)!important;
 }
