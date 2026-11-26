@@ -44,4 +44,6 @@ created for a commission. inspired by soviet brutalist architecture & russian co
 # Transparent Theme Template
 Customizable transparent theme template that can also serve as a standalone theme if you just want to add a background image to the client. i've added a lot of comments so hopefully it won't be hard to modify. also supports the built in "coal" and "light" themes. check my github repo for updates
 
+- theme: https://canary.fluxer.com/theme/9a252d0bc977c100
+
 <img src="./screenshots/preview-transparent-template.png" alt="screenshot of transparent theme template">
