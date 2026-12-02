@@ -2,7 +2,7 @@
  * @name Transparent theme template
  * @description customizable template for transparent themes. can also just be a used as a theme on its own.
  * @author deer
- * @version 1.2.3
+ * @version 1.2.4
  * @tags canary, template, transparent
  */
 
@@ -104,6 +104,9 @@ body::before {
 [class*="GuildsLayout.module__guildListScroller"], /* server sidebar */
 [class*="ChannelHeader.module__headerWrapper_"], /* channel header */
 [class*="MemberListContainer.module__memberListContainer_"], /* channel member list */
+[class*="ChannelMembers.module__virtualListContent_"],
+[data-flx="channel.channel-members.lazy-member-list.virtual-row.member--2"],
+[data-flx="channel.member-list-group-header"], /* member list flashing thing */
 [class*="ChannelChatLayout.module__messagesArea_"], /* channel message container */
 [class*='ChannelChatLayout.module__textareaArea_'], /* chat input area */
 [data-flx="channel.messages.bottom-fade"], /* chat messages bottom gradient */

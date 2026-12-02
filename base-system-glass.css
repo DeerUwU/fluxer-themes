@@ -1,4 +1,10 @@
-/* theme base */
+/**
+ * @name System Glass - BASE
+ * @description based on system24 by refact0r, using background art by ThaSilentArtist
+ * @author deer#1234
+ * @version 3.2.1
+ * @tags canary, frosted glass, modern, customizable
+ */
 
 body {
 	container-name: body;
@@ -241,6 +247,9 @@ body::after {
 [class^="UnreadChannelsContent.module__headerIconButton_"], /* inbox buttns */
 [class^="InboxMessageHeader.module__headerIconButton_"],
 [class*="MemberListContainer.module__memberListScroller_"],
+[class*="ChannelMembers.module__virtualListContent_"],
+[data-flx="channel.channel-members.lazy-member-list.virtual-row.member--2"],
+[data-flx="channel.member-list-group-header"], /* member list flashing thing */
 [class*="ChannelSearchResults.module__container_"],
 [class*="GuildNavbarSkeleton.module__skeletonHeader_"],
 [data-flx="channel.textarea.composer-action-stack"],
