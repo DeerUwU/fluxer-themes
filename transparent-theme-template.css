@@ -2,7 +2,7 @@
  * @name Transparent theme template
  * @description customizable template for transparent themes. can also just be a used as a theme on its own.
  * @author deer
- * @version 1.2.1
+ * @version 1.2.4
  * @tags canary, template, transparent
  */
 
@@ -104,6 +104,9 @@ body::before {
 [class*="GuildsLayout.module__guildListScroller"], /* server sidebar */
 [class*="ChannelHeader.module__headerWrapper_"], /* channel header */
 [class*="MemberListContainer.module__memberListContainer_"], /* channel member list */
+[class*="ChannelMembers.module__virtualListContent_"],
+[data-flx="channel.channel-members.lazy-member-list.virtual-row.member--2"],
+[data-flx="channel.member-list-group-header"], /* member list flashing thing */
 [class*="ChannelChatLayout.module__messagesArea_"], /* channel message container */
 [class*='ChannelChatLayout.module__textareaArea_'], /* chat input area */
 [data-flx="channel.messages.bottom-fade"], /* chat messages bottom gradient */
@@ -178,7 +181,6 @@ body::before {
 	background: transparent!important;
 }
 
-
 /* ---------------------------------------------------------------- */
 /* adding some color/blur to panels to look a little nicer
 /* ---------------------------------------------------------------- */
@@ -197,6 +199,7 @@ body::before {
 }
 
 /* blur light */
+[data-flx="app.user-area.user-area-inner.section"], /* self user status */
 [data-flx="user.user-settings-modal.modal-root"] /* settings page */ {
     background: var(--theme-shade-light)!important;
     backdrop-filter: blur(var(--theme-blur-strength));
@@ -204,7 +207,7 @@ body::before {
 
 /* shade dark */
 [data-flx="app.native-titlebar.titlebar"], /* window titlebar */
-[data-flx="forum.forum-post-card.card.open"], /* forum post card*/
+[data-flx="forum.forum-post-card.card"], /* forum post card*/
 [data-flx="forum.forum-post-card.card-media"],
 [data-flx="channel.barriers.barrier-components.barrier-base.div"], /* announcement channel text bar */
 [data-flx="channel.channel-attachment-area.attachment-action-bar.action-bar"] /* attachment upload options */
@@ -215,15 +218,19 @@ body::before {
 [class*="Button.module__secondary_"], /* secondary buttons */
 [class^="SegmentedTabs.module__tabList_"],
 [data-flx="ui.segmented-tabs.segmented-tabs.tab-background"],
-[data-flx="app.user-area.user-area-inner.section"], /* self user status */
 [data-flx="channel.message-search-bar.message-search-bar.input-container"], /* chat searchbar */
 [data-flx="channel.message-search-bar.filter-option.search-filter"], /* chat search filters */
 [class^="FormSurface.module__surface_"][data-protonpass-ignore="true"], /* hopefully search bars and nothing else */
 [data-flx="app.settings-modal-layout.settings-modal-desktop-sidebar.desktop-sidebar"], /* settings page sidebar */
 [data-flx="forum.forum-toolbar.entry-card"],
+[data-flx="forum.forum-post-card.card"]:hover,
+[data-flx="forum.forum-post-card.tag"],
+[data-flx="forum.forum-tag-pill.tag.click.button"],
+[data-flx="forum.forum-tag-pill.tag"],
 [data-flx="discovery.discovery.discovery-navbar.div"], /* discovery page navbar */
 [data-flx="discovery.discovery.discovery-guild-card.card.context-menu"], /* discovery page card */
 [data-flx="channel.lexical-channel-textarea-content.textarea-outer"]::after, /* chat input */
+[data-flx="channel.textarea.composer-action-stack"],
 [data-flx="voice.media-player.media-vertical-volume-control.mute-button.mute-click"], /* vc button */
 [data-flx="voice.voice-call-corner-controls.channel-header-icon.pop-out"], /* vc button */
 [data-flx="voice.voice-call-corner-controls.channel-header-icon.toggle-fullscreen"], /* vc button */
@@ -245,4 +252,8 @@ body::before {
 [data-flx="channel.channel-search-results.render-content.message-item"]
 {
     background: var(--theme-shade-light)!important;
+}
+
+[data-flx="forum.forum-tag-pill.tag.click.button"][aria-pressed="true"] {
+	background: var(--brand-primary)!important;
 }

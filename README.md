@@ -6,9 +6,9 @@ simply click one of the theme preset links. fluxer should automatically open and
 a highly customizable frosted glass theme for fluxer, based on refact0r's tui style discord theme [system24](https://github.com/refact0r/system24/).
 
 ### Presets
-- System-Glass: 			https://canary.fluxer.com/theme/824a181be20bf4d2
-- Terminal: 				https://canary.fluxer.com/theme/bc3dc690d589d117
-- Crystal: 					https://canary.fluxer.com/theme/b8334e90a67d1dd5
+- Ice: 						https://canary.fluxer.com/theme/3ffad6bb2f044392
+- Terminal: 				https://canary.fluxer.com/theme/c711620db5410e6a
+- Crystal: 					https://canary.fluxer.com/theme/d4efc0eec63ef9ce
 
 ### Customization
 All customization options are located inside the first body {} and :root {} tags. every option is clearly labeled and comes with descriptions. 
@@ -43,5 +43,7 @@ created for a commission. inspired by soviet brutalist architecture & russian co
 
 # Transparent Theme Template
 Customizable transparent theme template that can also serve as a standalone theme if you just want to add a background image to the client. i've added a lot of comments so hopefully it won't be hard to modify. also supports the built in "coal" and "light" themes. check my github repo for updates
+
+- theme: https://canary.fluxer.com/theme/9a252d0bc977c100
 
 <img src="./screenshots/preview-transparent-template.png" alt="screenshot of transparent theme template">

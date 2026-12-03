@@ -41,10 +41,10 @@ body {
 	--font-sans: 'Blinker', "Fluxer Sans", sans-serif;
 	/* change to '' for fluxer's default font 
 	--font-mono: 'DM Mono';*/
-	/* 300 is light, 400 is normal. DOES NOT AFFECT BOLD TEXT */
+	/* font weight for regular text. 300 is light, 400 is normal, 600 is bold. */
 	font-weight: 400;
-	/* decreases letter spacing for better readability. recommended on monospace fonts.*/
-	letter-spacing: 0.0ch;
+	/* changes letter spacing for better readability. recommended on monospace fonts.*/
+	letter-spacing: 0.03ch;
 
     /* ----------------------------------------------------------------------- */
     /* BACKGROUND SETTINGS
