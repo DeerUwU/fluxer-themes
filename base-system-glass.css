@@ -6,6 +6,9 @@
  * @tags canary, frosted glass, modern, customizable
  */
 
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap');
+
 body {
 	container-name: body;
 	
@@ -1038,11 +1041,23 @@ body::after {
 [class^="DirectMessageList.module__clickableItemIcon_"] {
 	background: var(--ThemeDarkenLight)!important;
 }
+
+[class^="Poll.module__poll_"],
+[class^="PollResultMessage.module__card_"] {
+	--poll-card: var(--ThemeBrightenLight);
+	--poll-row: var(--ThemeBrightenLight);
+}
+
+[data-flx="forum.forum-channel-view.forum-guidelines.guidelines"],
+[data-flx="forum.forum-post-card.card"],
 [class*="Button.module__secondary_"]:hover,
 [class^="DirectMessageList.module__clickableItemIcon_"]:hover {
 	background: var(--ThemeBrightenLight)!important;
 }
-
+[data-flx="forum.forum-post-card.card"]:hover,
+[data-flx="channel.poll.choice-radio.toggle-answer"]:hover {
+	background: var(--ThemeBrightenMedium)!important;
+}
 /* server title in channel list */
 [data-flx="app.guild-header.header-glass"] {
 	background-color: transparent;
@@ -1135,7 +1150,6 @@ body::after {
 /* discovery page cards */
 [data-flx="discovery.discovery.discovery-guild-card.card.context-menu"],
 /* forum post cards */
-[data-flx="forum.forum-post-card.card.open"],
 [data-flx="forum.forum-post-card.card-media"],
 /* search/input bars */
 [class*="Input.module__input_"],

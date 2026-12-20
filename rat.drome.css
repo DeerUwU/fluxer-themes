@@ -344,6 +344,9 @@ body::after {
 [data-flx="app.guild-sidebar.guild-navbar"], /* server channel list, title & banner */
 [data-flx="channel.guild-members-page.members-table-view.table-surface"], /* server member page table inner */
 [data-flx="channel.guild-members-page.members-table-view.table-head"], /* server member page table header */
+[class*="ChannelMembers.module__virtualListContent_"],
+[data-flx="channel.channel-members.lazy-member-list.virtual-row.member--2"],
+[data-flx="channel.member-list-group-header"], /* member list flashing thing */
 [class*="Divider.module__text_"],
 [class*="Divider.module__dateWithUnreadText_"],
 [class*="SplashScreen.module__splashOverlay_"],
